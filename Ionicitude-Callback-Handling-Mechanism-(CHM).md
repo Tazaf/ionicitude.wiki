@@ -11,7 +11,7 @@ Ionicitude.init({
 
 **If you do use your personnal CHM, you can skip the rest of this section.**
 
-## `document.location` URL format
+# `document.location` URL format
 
 To properly function, Ionicitude's CHM needs that every URL passed as a value to `document.location` in an AR World's JS follows a particular format.
 
@@ -21,14 +21,14 @@ To properly function, Ionicitude's CHM needs that every URL passed as a value to
 	1. the name of the Action in point #2 must be followed by the `?` character.
 	2. the remaining characters must form a valid JSON Object declaration. Each of this object property being one of the needed arguments.
 
-### Valids AR View's URL
+## Valids AR View's URL
 All the following `document.location`'s URLs will be correctly interpreted and executed by the CHM:
 
 * `"architectsdk://foo"` will call the `foo` Action with no argument
 * `"architectsdk://foo?{"bar":"baz"}"` will call the `foo` Action with `{bar: "baz"}` as its argument
 * `"architectsdk://foo?{"bar": 1, "baz": {"fooBar": 123}}"` will call the `foo` Action with `{bar: 1, baz: {fooBar: 123}}` as its argument
 
-### Invalids AR View's URL
+## Invalids AR View's URL
 All the following URLs will fail, throwing a `SyntaxError`:
 
 * `foo` - URL does not start with `architectsdk://`
@@ -36,10 +36,10 @@ All the following URLs will fail, throwing a `SyntaxError`:
 * `architectsdk://foo{"bar": "baz"}` - the `?` character is missing between the Action's name and the JSON Object argument
 * `architectsdk://foo?bar` - the characters following the `?` must form a valid JSON Object.
 
-## CHM Actions Mapping
+# CHM Actions Mapping
 Obviously, the Action name that you pass in the `document.location`'s URL must match an existing function, somewhere. By default, Ionicitude's CHM will try and execute this function from it's own Action library. But because Ionicitude is _(sadly)_ not omniscient, it can not already contain everything that your AR View could call. In fact, its kinda empty in the beginning.
 
-### Registering Actions
+## Registering Actions
 You'll have to register an Action to Ionicitude's library before calling it from inside an AR View. Do this by calling `Ionicitude.addAction()` and passing it either a **name** and an **anonymous** function as a callback, or just a **named** function. **Anything else will throw a TypeError.**
 
 ----------
@@ -98,13 +98,13 @@ Ionicitude
 // that can be called with a 'document.location' statement.
 ```
 
-### Action's arguments
+## Action's arguments
 When called by a `document.location` statement, a registered Action's callback will receive two arguments:
 
 * `service`: The Ionicitude service, if you need to call any method from its [API](#api-definition)
 * `param`: An object containing, as its properties, your callback's arguments, when provided by the `document.location` statement (see [`document.location` URL format](#documentlocation-url-format))
 
-## Full example
+# Full example
 
 To wrap up all this Action business, here is a example.
 
