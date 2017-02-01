@@ -1,5 +1,7 @@
 ![Ionicitude logo](https://github.com/Tazaf/ionicitude/blob/master/docs/logo_min.png)
 
+# Ionicitude
+
 ```
 AngularJS module for using the Wikitude cordova plugin in an Ionic project.
 ```
