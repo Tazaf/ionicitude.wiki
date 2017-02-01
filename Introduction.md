@@ -9,3 +9,7 @@ _Since it's quite a pain to type, I'll call them **AR World** throughout the res
 
 ### Important note
 :warning: **The cordova Wikitude plugin relies heavily on the device's hardware and software (camera, accelerometer, compass, etc). Thus, _you won't be able to test your app (at least the AR part of it) anywhere except on a real device_. Testing it in a browser or an emulator will fail.**
+
+***
+**Next step : Installing the Wikitude Plugin**
+***
