@@ -9,6 +9,9 @@ AngularJS module for using the Wikitude cordova plugin in an Ionic project.
 # Disclaimer
 **Please note that this project is not developped in association with or related to neither the Ionic team nor the Wikitude team.**
 
+***
+Let's start by the [Introduction](https://github.com/Tazaf/ionicitude/wiki/Introduction)
+***
 # Demo Application
 An demo application that uses Ionicitude in an Ionic app can be found [here](https://github.com/Tazaf/IonicitudeDemoApp).
 
@@ -45,7 +48,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
-***
-Let's start by the [Introduction](https://github.com/Tazaf/ionicitude/wiki/Introduction)
-***
