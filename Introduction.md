@@ -1,14 +1,4 @@
-![Ionicitude logo](https://github.com/Tazaf/ionicitude/blob/master/docs/logo_min.png)
-
-# Ionicitude
-
-AngularJS module for using the Wikitude cordova plugin in an Ionic project.
-
-# Introduction
 This bower package is designed for Ionic developers that wants to use the [cordova Wikitude plugin](http://www.wikitude.com/products/extensions/cordova-plugin-augmented-reality/) to add Augmented Reality (AR) in their app. It provides an Angular Service, named **Ionicitude**, with a simple API to interact with the cordova plugin, wether it be setting it, launching it or handling the AR Views' requests (more about that later).
-
-## Disclaimer
-**Please note that this project is not developped in association with or related to neither the Ionic team nor the Wikitude team.**
 
 ## What is the cordova Wikitude plugin?
 It's a plugin that allows users to experience Augmented Realtity on their device through an hybrid Cordova (or Ionic in our case) app. This AR experience can rely on user's location (think [Ingress](https://www.ingress.com/)) or on images recognition and tracking, or both. The possibilities are quite impressive and I encourage you to take a look at [the official Demo app](http://www.wikitude.com/try/) to grasp the extent of what can be accomplish with the plugin.
