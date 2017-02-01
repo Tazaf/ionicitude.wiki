@@ -2,7 +2,7 @@
 
 It's very important to understand that when the Wikitude plugin launches an AR View, it does not so in the context of your Ionic App. It creates a completely new, independant, agnostic WebView, that comes over your Ionic App WebView (check the following diagram). This means that all your data, scopes, services, controllers or whatever your app is using are complete strangers for the AR View.
 
-![New AR View - Diagram](docs/new-ar-view.jpg)
+![New AR View - Diagram](https://github.com/Tazaf/ionicitude/blob/master/docs/new-ar-view.jpg)
 
 To overcome this, the Wikitude staff added some callback mechanism for the two WebViews to communicate, much like a basic client/server architecture, the AR View being the client, and your app being the server.
 
