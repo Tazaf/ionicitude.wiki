@@ -104,7 +104,7 @@ When called by a `document.location` statement, a registered Action's callback w
 * `service`: The Ionicitude service, if you need to call any method from its [API](#api-definition)
 * `param`: An object containing, as its properties, your callback's arguments, when provided by the `document.location` statement (see [`document.location` URL format](#documentlocation-url-format))
 
-### Full example
+## Full example
 
 To wrap up all this Action business, here is a example.
 
