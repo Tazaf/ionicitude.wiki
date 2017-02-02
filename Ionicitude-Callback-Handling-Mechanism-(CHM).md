@@ -43,7 +43,7 @@ Obviously, the Action name that you pass in the `document.location`'s URL must m
 You'll have to register an Action to Ionicitude's library before calling it from inside an AR View. Do this by calling `Ionicitude.addAction()` and passing it either a **name** and an **anonymous** function as a callback, or just a **named** function. **Anything else will throw a TypeError.**
 
 ----------
-_Please, see [API Definition > `addAction()`](#addaction) for details about this method._
+_Please, see [API Definition > `addAction()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#addaction) for details about this method._
 
 ----------
 
