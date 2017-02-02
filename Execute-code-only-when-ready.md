@@ -7,7 +7,7 @@ Ionicitude.ready();
 ```
 
 ----------
-_Please, see [API Definition > `ready()`](#ready) for the complete details about this method._
+_Please, see [API Definition > `ready()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#ready) for the complete details about this method._
 
 ----------
 
