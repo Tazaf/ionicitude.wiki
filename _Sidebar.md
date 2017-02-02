@@ -18,24 +18,24 @@
 1. [Ionicitude Callback Handling Mechanism (CHM)](https://github.com/Tazaf/ionicitude/wiki/Ionicitude-Callback-Handling-Mechanism-(CHM))
 
 # [API Definition](https://github.com/Tazaf/ionicitude/wiki/API-Definition)
-[`addAction()`](#addaction)
+[`addAction()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#addaction)
 
-[`callJavaScript()`](#calljavascript)
+[`callJavaScript()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#calljavascript)
 
-[`captureScreen()`](#capturescreen)
+[`captureScreen()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#capturescreen)
 
-[`checkDevice()`](#checkdevice)
+[`checkDevice()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#checkdevice)
 
-[`close()`](#close)
+[`close()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#close)
 
-[`hide()`](#hide)
+[`hide()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#hide)
 
-[`init()`](#init)
+[`init()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#init)
 
-[`launchAR()`](#launchar)
+[`launchAR()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#launchar)
 
-[`ready()`](#ready)
+[`ready()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#ready)
 
-[`show()`](#show)
+[`show()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#show)
 
-[`setLocation()`](#setlocation)
+[`setLocation()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#setlocation)
