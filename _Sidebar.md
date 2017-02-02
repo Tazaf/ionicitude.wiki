@@ -1,25 +1,41 @@
 # Documentation
-  - [`addAction()`](#addaction)
-  - [`callJavaScript()`](#calljavascript)
-  - [`captureScreen()`](#capturescreen)
-  - [`checkDevice()`](#checkdevice)
-  - [`close()`](#close)
-  - [`hide()`](#hide)
-  - [`init()`](#init)
-  - [`launchAR()`](#launchar)
-  - [`ready()`](#ready)
-  - [`show()`](#show)
-  - [`setLocation()`](#setlocation)
+1. [Introduction](https://github.com/Tazaf/ionicitude/wiki/Introduction)
+
+1. [Installing the Wikitude plugin](https://github.com/Tazaf/ionicitude/wiki/Installing-the-Wikitude-plugin)
+
+1. [Installing Ionicitude](https://github.com/Tazaf/ionicitude/wiki/Installing-Ionicitude)
+
+1. [Initialize Ionicitude](https://github.com/Tazaf/ionicitude/wiki/Initialize-Ionicitude)
+
+1. [Checking Device's Features](https://github.com/Tazaf/ionicitude/wiki/Checking-Device's-Features)
+
+1. [Execute code only when ready](https://github.com/Tazaf/ionicitude/wiki/Execute-code-only-when-ready)
+
+1. [Launching an AR World](https://github.com/Tazaf/ionicitude/wiki/Launching-an-AR-World)
+
+1. [Interaction between the Ionic app and the AR View](https://github.com/Tazaf/ionicitude/wiki/Interaction-between-the-Ionic-app-and-the-AR-View)
+
+1. [Ionicitude Callback Handling Mechanism (CHM)](https://github.com/Tazaf/ionicitude/wiki/Ionicitude-Callback-Handling-Mechanism-(CHM))
 
 # API Definition
-  - [`addAction()`](#addaction)
-  - [`callJavaScript()`](#calljavascript)
-  - [`captureScreen()`](#capturescreen)
-  - [`checkDevice()`](#checkdevice)
-  - [`close()`](#close)
-  - [`hide()`](#hide)
-  - [`init()`](#init)
-  - [`launchAR()`](#launchar)
-  - [`ready()`](#ready)
-  - [`show()`](#show)
-  - [`setLocation()`](#setlocation)
+[`addAction()`](#addaction)
+
+[`callJavaScript()`](#calljavascript)
+
+[`captureScreen()`](#capturescreen)
+
+[`checkDevice()`](#checkdevice)
+
+[`close()`](#close)
+
+[`hide()`](#hide)
+
+[`init()`](#init)
+
+[`launchAR()`](#launchar)
+
+[`ready()`](#ready)
+
+[`show()`](#show)
+
+[`setLocation()`](#setlocation)
