@@ -1,6 +1,6 @@
 OK :ok_hand: ! Now that you have successfully installed the cordova Wikitude plugin (right?), it's time to use it with Ionicitude. To install it, you have two choices.
 
-## 1a. With `ionic add`
+## 1a. With `ionic add` _(recommanded)_
 
 Using any command ligne tool, go to your app's root directory and type:
 
@@ -22,6 +22,27 @@ Or, if you want the humanly readable version :
 
 ```html
 <script src="lib/ionicitude/dist/ionicitude.js"></script>
+```
+
+## 1b. Using `npm install`
+For those of you who prefer to use `npm install`, you can use this to install the ionicitude plugin.
+This can be achieved using the following command:
+
+```
+npm install Tazaf/ionicitude
+```
+
+The plugin will then be available in your app's `node_modules` folder.
+But considering that Ionic only serves files if they are placed on the `www` folder or one of its subfolders, you'll still need to copy/paste the file you want to use there, and add it to your `index.html` file after the calls to `ionic.bundle.js` and `cordova.js` :
+
+```html
+<script src="path/to/the/file/ionicitude.min.js"></script>
+```
+
+Or, if you copied the humanly readable version :
+
+```html
+<script src="path/to/the/file/ionicitude.js"></script>
 ```
 
 ## 1b. Manually
