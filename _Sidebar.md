@@ -1,3 +1,15 @@
+# Documentation
+  - [`addAction()`](#addaction)
+  - [`callJavaScript()`](#calljavascript)
+  - [`captureScreen()`](#capturescreen)
+  - [`checkDevice()`](#checkdevice)
+  - [`close()`](#close)
+  - [`hide()`](#hide)
+  - [`init()`](#init)
+  - [`launchAR()`](#launchar)
+  - [`ready()`](#ready)
+  - [`show()`](#show)
+  - [`setLocation()`](#setlocation)
 # API Definition
   - [`addAction()`](#addaction)
   - [`callJavaScript()`](#calljavascript)
