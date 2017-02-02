@@ -10,6 +10,7 @@
   - [`ready()`](#ready)
   - [`show()`](#show)
   - [`setLocation()`](#setlocation)
+
 # API Definition
   - [`addAction()`](#addaction)
   - [`callJavaScript()`](#calljavascript)
