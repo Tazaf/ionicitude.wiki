@@ -21,13 +21,13 @@ document.location = 'architectsdk://foo?bar';
 
 This previsouly registered callback function is then responsible of analyzing, interpreting and executing whatever it's asked to do by the URL.
 
-Thankfully, Ionicitude provides you with it's own callback handling mechanism, so you wouldn't have to worry about that. But you can still set up your own mechanism, if you want. Please, see [Ionicitude Callback Handling Mechanism](#ionicitude-callback-handling-mechanism-chm) for more details.
+Thankfully, Ionicitude provides you with it's own callback handling mechanism, so you wouldn't have to worry about that. But you can still set up your own mechanism, if you want. Please, see [Ionicitude Callback Handling Mechanism](https://github.com/Tazaf/ionicitude/wiki/Ionicitude-Callback-Handling-Mechanism-(CHM)) for more details.
 
 ### From: Ionic App, To: AR View
 If you want your Ionic App to trigger some behavior inside the AR View (in reaction to an AR View `document.location` call, for example), you can use `Ionicitude.callJavaScript()` _(mind the capital 'S')_ to do so.
 
 ----------
-_Please, see [API Definition > `callJavaScript()`](#calljavascript) for details about this method._
+_Please, see [API Definition > `callJavaScript()`](https://github.com/Tazaf/ionicitude/wiki/API-Definition#calljavascript) for details about this method._
 
 ----------
 
