@@ -137,3 +137,6 @@ Ionicitude.addAction(function foo(service, param) {
 
 **If your Action only needs the `param` argument without the `service` one, its callback still must accept the two arguments in the right order : `function foo(service, param) { ... }`.**
 **But if your Action needs only to interact with the `service`, its callback could accept one argument : `function foo(service) { ... }`.**
+***
+Next step : [API Definition](https://github.com/Tazaf/ionicitude/wiki/API-Definition)
+***
