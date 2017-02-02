@@ -4,11 +4,11 @@ OK :ok_hand: ! Now that you have successfully installed the cordova Wikitude plu
 
 Using any command ligne tool, go to your app's root directory and type:
 
-`ionic add tazaf/ionicitude`
+`ionic add ionicitude`
 
 or
 
-`bower install --save-dev tazaf/ionicitude`
+`bower install --save ionicitude`
 
 After some download, Ionicitude will be installed on your project.
 
