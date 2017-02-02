@@ -1,4 +1,4 @@
-OK :ok_hand: ! Now that you have successfully installed the cordova Wikitude plugin (right?), it's time to use it with Ionicitude. To install it, you have two choices.
+OK :ok_hand: ! Now that you have successfully installed the cordova Wikitude plugin (right?), it's time to install Ionicitude, in order to manipulate this freshly installed cordova plugin. To install ionicitude, you have several choices.
 
 ## 1a. With `ionic add` _(recommanded)_
 
@@ -10,7 +10,9 @@ or
 
 `bower install --save-dev tazaf/ionicitude`
 
-After some download, Ionicitude will be installed on your project. **The files will be locate in `www/lib/ionicitude`.**
+After some download, Ionicitude will be installed on your project.
+
+**The files will be locate in `www/lib/ionicitude`.**
 
 You will then need to add the following line in your app's `index.html`, after the calls to `ionic.bundle.js` and `cordova.js` :
 
