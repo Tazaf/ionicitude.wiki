@@ -29,6 +29,3 @@ Ionicitude.ready(function () {
 This will ensure that the launch is done **only** when Ionicitude's initialization is fully completed.
 
 **Some Ionicitude's method can be safely called even if the module is not initialized, so using the `ready()` method is not mandatory for every use case. Nonetheless, it's a good practice to always encapsulate any call the module inside this method, to be extra sure.**
-***
-Next step : [Launching an AR World](https://github.com/Tazaf/ionicitude/wiki/Launching-an-AR-World)
-***
