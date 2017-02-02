@@ -17,7 +17,7 @@ document.location = 'architectsdk://foo?bar';
 
 ... that's the signal for the AR View that it needs to call a previsouly registered callback function on the Ionic App (more on that [later](#ionicitude-callback-handling-mechanism-chm)), and pass it the URL _(the value of `document.location`)_ as a String argument.
 
-![Callback Function](docs/callback-function.jpg)
+![Callback Function](https://github.com/Tazaf/ionicitude/blob/master/docs/callback-function.jpg)
 
 This previsouly registered callback function is then responsible of analyzing, interpreting and executing whatever it's asked to do by the URL.
 
