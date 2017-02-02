@@ -1,5 +1,5 @@
 # Documentation
-1. [Introduction](https://github.com/Tazaf/ionicitude/wiki/Introduction)
+1. [Introduction](https://github.com/Tazaf/ionicitude/wiki)
 
 1. [Installing the Wikitude plugin](https://github.com/Tazaf/ionicitude/wiki/Installing-the-Wikitude-plugin)
 
