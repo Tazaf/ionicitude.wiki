@@ -15,7 +15,7 @@ Remember when I said earlier that an AR World is ultimately juste HTML/CSS/JS fi
 document.location = 'architectsdk://foo?bar';
 ```
 
-... that's the signal for the AR View that it needs to call a previsouly registered callback function on the Ionic App (more on that [later](#ionicitude-callback-handling-mechanism-chm)), and pass it the URL _(the value of `document.location`)_ as a String argument.
+... that's the signal for the AR View that it needs to call a previsouly registered callback function on the Ionic App (more on that [later](https://github.com/Tazaf/ionicitude/wiki/Ionicitude-Callback-Handling-Mechanism-(CHM))), and pass it the URL _(the value of `document.location`)_ as a String argument.
 
 ![Callback Function](https://github.com/Tazaf/ionicitude/blob/master/docs/callback-function.jpg)
 
