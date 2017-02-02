@@ -58,3 +58,4 @@ Ionicitude.checkDevice()
 ```
 ***
 Next step : [Execute code only when ready](https://github.com/Tazaf/ionicitude/wiki/Execute-code-only-when-ready)
+***
