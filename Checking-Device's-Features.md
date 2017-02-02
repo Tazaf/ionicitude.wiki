@@ -56,6 +56,3 @@ Ionicitude.checkDevice()
     // What do you want to do if the device doesn't support at least one of the feature?
   });
 ```
-***
-Next step : [Execute code only when ready](https://github.com/Tazaf/ionicitude/wiki/Execute-code-only-when-ready)
-***
