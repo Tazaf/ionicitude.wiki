@@ -31,21 +31,29 @@ For those of you who prefer to use `npm install`, you can use this to install th
 This can be achieved using the following command:
 
 ```
-npm install Tazaf/ionicitude
+npm install --save Tazaf/ionicitude
 ```
 
 The plugin will then be available in your app's `node_modules` folder, and the `.js` files are located on the `dist` subfolder.
 
-Unfortunately, considering that Ionic only serves files if they are placed on the `www` folder or one of its subfolders, you'll still need to copy/paste the file you want to use there, and add it to your `index.html` file after the calls to `ionic.bundle.js` and `cordova.js` :
+But this is not enough: in order to use Ionicitude in your code, its file(s) must be in the `www` folder of your project (or any of the subfolder). Ionic has a special folder for these kind of plugin and this is the `www/lib` folder.
 
-```html
-<script src="path/to/the/file/ionicitude.min.js"></script>
+The NPM package of Ionicitude comes with a script that copies the necesseray files from the plugin and paste them in a new `ionicitude` folder right inside the `www/lib` folder. To execute this script, type the following command:
+
+```
+./node_modules/.bin/install-ionicitude
 ```
 
-Or, if you copied the humanly readable version :
+When the script is done (it should tell you so), you'll finally need to insert the `.js` file in your app's `index.html`, after the calls to `ionic.bundle.js` and `cordova.js` :
 
 ```html
-<script src="path/to/the/file/ionicitude.js"></script>
+<script src="lib/ionicitude/dist/ionicitude.min.js"></script>
+```
+
+Or, if you want the humanly readable version :
+
+```html
+<script src="lib/ionicitude/dist/ionicitude.js"></script>
 ```
 
 ## 1b. Manually
