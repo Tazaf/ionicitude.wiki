@@ -101,7 +101,7 @@ Ionicitude
 ## Action's arguments
 When called by a `document.location` statement, a registered Action's callback will receive two arguments:
 
-* `service`: The Ionicitude service, if you need to call any method from its [API](#api-definition)
+* `service`: The Ionicitude service, if you need to call any method from its [API](https://github.com/Tazaf/ionicitude/wiki/API-Definition)
 * `param`: An object containing, as its properties, your callback's arguments, when provided by the `document.location` statement (see [`document.location` URL format](#documentlocation-url-format))
 
 # Full example
