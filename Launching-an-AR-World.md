@@ -64,3 +64,6 @@ Ionicitude.launchAR()
 ```
 
 **:warning: Note that if you try to launch an AR World on a device that didn't successfully passed the `checkDevice()` test, `Ionicitude.launchAR()` will throw an `UnsupportedFeatureError`.**
+***
+Next step : [Interaction between the Ionic app and the AR View](https://github.com/Tazaf/ionicitude/wiki/Interaction-between-the-Ionic-app-and-the-AR-View)
+***
