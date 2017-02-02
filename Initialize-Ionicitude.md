@@ -30,3 +30,4 @@ function run($ionicPlatform, Ionicitude) {
 `Ionicitude.init()` is a promise that returns the Ionicitude service as the resolved value. If anything goes wrong while initializing, the error is passed as the rejected value.
 ***
 Next step : [Checking Device's Features](https://github.com/Tazaf/ionicitude/wiki/Checking-Device's-Features)
+***
