@@ -48,6 +48,3 @@ Whatever installing method you choose, you'll finally have to register the modul
 // In app.js or wherever you created your app's module
 angular.module('app', ['ionic', 'IonicitudeModule', /* other dependencies */]);
 ```
-***
-Next step : [Initialize Ionicitude](https://github.com/Tazaf/ionicitude/wiki/Initialize-Ionicitude)
-***
