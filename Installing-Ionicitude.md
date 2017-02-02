@@ -32,8 +32,9 @@ This can be achieved using the following command:
 npm install Tazaf/ionicitude
 ```
 
-The plugin will then be available in your app's `node_modules` folder.
-But considering that Ionic only serves files if they are placed on the `www` folder or one of its subfolders, you'll still need to copy/paste the file you want to use there, and add it to your `index.html` file after the calls to `ionic.bundle.js` and `cordova.js` :
+The plugin will then be available in your app's `node_modules` folder, and the `.js` files are located on the `dist` subfolder.
+
+Unfortunately, considering that Ionic only serves files if they are placed on the `www` folder or one of its subfolders, you'll still need to copy/paste the file you want to use there, and add it to your `index.html` file after the calls to `ionic.bundle.js` and `cordova.js` :
 
 ```html
 <script src="path/to/the/file/ionicitude.min.js"></script>
