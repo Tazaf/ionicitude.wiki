@@ -46,5 +46,5 @@ This will call the `getQuestion()` function, passing it `42` as it's only argume
 
 This `callJavaScript()` method is designed to be called only when an AR View is currently active. If you try to call `Ionicitude.callJavaScript()` without having any active AR View, nothing will happen.
 ***
-Next step : [Ionicitude-Callback-Handling-Mechanism-(CHM)](https://github.com/Tazaf/ionicitude/wiki/Ionicitude-Callback-Handling-Mechanism-(CHM))
+Next step : [Ionicitude Callback Handling Mechanism (CHM)](https://github.com/Tazaf/ionicitude/wiki/Ionicitude-Callback-Handling-Mechanism-(CHM))
 ***
