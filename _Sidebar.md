@@ -1,3 +1,4 @@
+# API Definition
   - [`addAction()`](#addaction)
   - [`callJavaScript()`](#calljavascript)
   - [`captureScreen()`](#capturescreen)
