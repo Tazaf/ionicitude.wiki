@@ -31,7 +31,7 @@ For those of you who prefer to use `npm install`, you can use this to install th
 This can be achieved using the following command:
 
 ```
-npm install --save Tazaf/ionicitude
+npm install --save ionicitude
 ```
 
 The plugin will then be available in your app's `node_modules` folder, and the `.js` files are located on the `dist` subfolder.
