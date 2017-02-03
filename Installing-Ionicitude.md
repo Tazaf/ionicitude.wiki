@@ -62,7 +62,7 @@ To simplify these operations, you could update the `package.json` by adding a "p
   ...
 }
 ```
-This way, each time you do a `npm install` in your project folder, npm will go and fetch the latest version of your package (specifically Ionicitude) and execute the Ionicitude scrip that copies the latest files in the right place of your project.
+This way, each time you do a `npm install` in your project folder, npm will go and fetch the latest version of your package (specifically Ionicitude) and execute the Ionicitude script that copies the latest files in the right place of your project.
 
 ### Insert the `<script>`
 When the script is done (it should tell you so), you'll finally need to insert the `.js` file in your app's `index.html`, after the calls to `ionic.bundle.js` and `cordova.js` :
