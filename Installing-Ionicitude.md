@@ -48,8 +48,8 @@ You could do this by hand, but the NPM package of Ionicitude comes with a script
 ```
 
 ### [Optionnal] Update your `package.json`
-If you stop at the previous operations, you'll have to do them again every time you update the Ionicitude package.
-To simplify these operations, you could update the `package.json` by adding a "postinstall" attribute to the "scripts" attributes, like this:
+If you only do the previous operations, you'll have to do them again every time you update the Ionicitude package through a `npm install`.
+To spare you the trouble, you could update your poject's `package.json` by adding a "postinstall" attribute to the "scripts" attribute, like this:
 
 ```javascript
 // package.json
