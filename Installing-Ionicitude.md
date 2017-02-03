@@ -28,6 +28,8 @@ Or, if you want the humanly readable version :
 
 ## 1b. Using `npm install`
 For those of you who prefer to use `npm install`, you can use this to install the ionicitude plugin.
+
+### Install the package
 This can be achieved using the following command:
 
 ```
@@ -36,14 +38,33 @@ npm install --save ionicitude
 
 The plugin will then be available in your app's `node_modules` folder, and the `.js` files are located on the `dist` subfolder.
 
+### Copy the file
 But this is not enough ! In order to use Ionicitude in your code, its file(s) must be in the `www` folder of your project (or any of the subfolder). **Ionic has a special folder for this kind of plugin and this is the `www/lib` folder.**
 
-The NPM package of Ionicitude comes with a script **that copies the necesseray files from the plugin and paste them in a new `ionicitude` folder right inside the `www/lib` folder**. To execute this script, type the following command:
+You could do this by hand, but the NPM package of Ionicitude comes with a script **that copies the necesseray files from the plugin and paste them in a new `ionicitude` folder right inside the `www/lib` folder**. To execute this script, type the following command:
 
 ```
 ./node_modules/.bin/install-ionicitude
 ```
 
+### [Optionnal] Update your `package.json`
+If you stop at the previous operations, you'll have to do them again every time you update the Ionicitude package.
+To simplify these operations, you could update the `package.json` by adding a "postinstall" attribute to the "scripts" attributes, like this:
+
+```javascript
+// package.json
+{
+  ...
+  "scripts": {
+    ...
+    "postinstall": "./node_modules/.bin/install-ionicitude"
+  },
+  ...
+}
+```
+This way, each time you do a `npm install` in your project folder, npm will go and fetch the latest version of your package (specifically Ionicitude) and execute the Ionicitude scrip that copies the latest files in the right place of your project.
+
+### Insert the `<script>`
 When the script is done (it should tell you so), you'll finally need to insert the `.js` file in your app's `index.html`, after the calls to `ionic.bundle.js` and `cordova.js` :
 
 ```html
