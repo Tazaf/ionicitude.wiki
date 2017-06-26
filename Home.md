@@ -7,7 +7,7 @@ It's a plugin that allows users to experience Augmented Reality on their device 
 
 An AR Experience is, in the end, nothing more than a bunch of HTML/CSS/JS files. This set of files is called **ARchitect World** by the Wikitude staff.
 
-_Since it's quite a pain to type, I'll call them **AR World** throughout the rest of this README._
+_Since it's quite a pain to type, I'll call them **AR World** throughout the rest of this Wiki._
 
 ### Important note
 :warning: **The cordova Wikitude plugin relies heavily on the device's hardware and software (camera, accelerometer, compass, etc). Thus, _you won't be able to test your app (at least the AR part of it) anywhere except on a real device_. Testing it in a browser or an emulator will fail.**
