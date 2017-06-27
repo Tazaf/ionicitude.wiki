@@ -2,7 +2,10 @@
 
 Since Ionicitude is a service that uses the cordova Wikitude plugin, you'll need to first install the plugin on your project. Do it with the following command (that can take a while: it's a heavy plugin):
 
-`ionic plugin add https://github.com/Wikitude/wikitude-cordova-plugin.git`
+```
+$> ionic plugin add https://github.com/Wikitude/wikitude-cordova-plugin.git
+```
+
 ## Wikitude Licence Key
 To use the Wikitude plugin, you have to have a valid **licence key**. You can obtain one by registering on [the Wikitude site](http://www.wikitude.com/developer/documentation/phonegap) (top-right of the screen), logging in, and accessing the [licence key management page](http://www.wikitude.com/developer/licenses). Here, you can download a free trial licence key for the Wikitude SDK.
 
@@ -21,23 +24,31 @@ If you want your Ionic app to build correctly for android, with the cordova Wiki
 
 That's cool. But, when you do, don't forget to do it with:
 
-`ionic platform add android@5.0.0`
+```
+$> ionic platform add android@5.0.0
+```
 
 ### You already added your platform(s) ?
 
 Hey, no prob'. You can check your installed android platform version with...
 
-`ionic platform`
+```
+$> ionic platform
+```
 
 ...and if it's lower than `5.0.0`, you can update it:
 
-`ionic platform update android@5.0.0`
+```
+$> ionic platform update android@5.0.0
+```
 
 ### How to check it worked
 
 When it's done, you can check that everything's OK by typing this command (and crossing your fingers):
 
-`ionic build android`
+```
+$> ionic build android
+```
 
 If you see an easing `BUILD SUCCESSFULL` at the end of the process, congrats! Your app is building.
 
