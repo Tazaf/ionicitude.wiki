@@ -27,7 +27,7 @@ As for now, there's only two features that an AR World can require:
 * `'geo'` - This feature is needed by an AR World when it wants to use the user's location and manipulates geodata in a general way.
 * `'2d_tracking` - This feature is needed by an AR World when it wants to use image recognition and/or image tracking.
 
-Initially, `checkDevice()` checks if the device supports both of these features, but if your app will ever use only one of them, you can tell that to Ionicitude when initializing the service by passing an object argument to `Ionicitude.init()` with at least a `reqFeatures` array property:
+By default, `checkDevice()` checks if the device supports both of these features, but if your app will ever use only one of them, you can tell that to Ionicitude when initializing the service by passing an object argument to `Ionicitude.init()` with at least a `reqFeatures` array property:
 
 ```javascript
 // Your app only needs geolocation features ? Do...
