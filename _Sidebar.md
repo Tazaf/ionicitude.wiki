@@ -23,9 +23,17 @@
 * [`captureScreen()`](https://github.com/Tazaf/ionicitude/wiki/captureScreen())
 * [`checkDevice()`](https://github.com/Tazaf/ionicitude/wiki/checkDevice())
 * [`close()`](https://github.com/Tazaf/ionicitude/wiki/close())
+* `getSDKBuildInformation()`
+* `getSDKVersion()`
 * [`hide()`](https://github.com/Tazaf/ionicitude/wiki/hide())
 * [`init()`](https://github.com/Tazaf/ionicitude/wiki/init())
 * [`launchAR()`](https://github.com/Tazaf/ionicitude/wiki/launchAR())
+* `openAppSettings()`
 * [`ready()`](https://github.com/Tazaf/ionicitude/wiki/ready())
+* `requestAccess()`
 * [`show()`](https://github.com/Tazaf/ionicitude/wiki/show())
+* `setBackButtonCallback()`
+* `setErrorHandler()`
+* `setDeviceSensorsFinishedCalibrationHandler()`
+* `setDeviceSensorsNeedCalibrationHandler()`
 * [`setLocation()`](https://github.com/Tazaf/ionicitude/wiki/setLocation())
