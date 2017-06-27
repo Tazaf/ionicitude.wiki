@@ -15,7 +15,7 @@ If you want to use another name than `wikitude-worlds` for your AR Worlds' root 
 
 ```javascript
 Ionicitude.init({
-	worldsRootFolder: 'my-personal-ar-worlds-folder-with-a-much-better-name'
+  worldsRootFolder: 'my-personal-ar-worlds-folder-with-a-much-better-name'
 });
 ```
 
@@ -25,16 +25,16 @@ In the end, your files organization should look like this:
 
 ```
 [your app root directory]/
-	...
-	www/
-		...
-		wikitude-worlds/ **Or whatever name you set**
-			world-foo/
-				index.html
-				... some other files or folders ...
-			world-bar/
-				index.html
-				... some other files or folders ...
+    ...
+    www/
+        ...
+        wikitude-worlds/ **Or whatever name you set**
+            world-foo/
+                index.html
+                ... some other files or folders ...
+            world-bar/
+                index.html
+                ... some other files or folders ...
 ```
 
 ## Actually launching an AR World
@@ -55,12 +55,12 @@ This will take the `index.html` file inside the `world-foo` folder, and launch a
 
 ```javascript
 Ionicitude.launchAR()
-	.then(function(success) {
-		// What to do when the launch is successfull
-	})
-	.catch(function(error) {
-		// What to do when the launch has failed
-	});
+  .then(function(success) {
+    // What to do when the launch is successfull
+  })
+  .catch(function(error) {
+    // What to do when the launch has failed
+  });
 ```
 
 **:warning: Note that if you try to launch an AR World on a device that didn't successfully passed the `checkDevice()` test, `Ionicitude.launchAR()` will throw an `UnsupportedFeatureError`.**
