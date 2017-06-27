@@ -27,10 +27,10 @@ Ionicitude.init();
 
 // With custom behavior and/or settings
 Ionicitude.init({
-	customCallback: function(URL) { /* Handle the URL yourself */ },
-	doDeviceCheck: false, // Will skip the call to checkDevice()
-	reqFEatures: ["geo"], // checkDevice() will only check the geolocalization feature
-	worldLoadConfig: {camera_position: 'front'}, // The front camera will be used by the AR Views.
-	worldsRootFolder: "my_custom_world_folder"
+  customCallback: function(URL) { /* Handle the URL yourself */ },
+  doDeviceCheck: false, // Will skip the call to checkDevice()
+  reqFEatures: ["geo"], // checkDevice() will only check the geolocalization feature
+  worldLoadConfig: {camera_position: 'front'}, // The front camera will be used by the AR Views.
+  worldsRootFolder: "my_custom_world_folder"
 });
 ```
