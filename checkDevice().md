@@ -11,10 +11,10 @@ By default, the needed features against which the device is check are `geo` and 
 # Usage
 ```javascript
 Ionicitude.checkDevice()
-	.then(function(success) {
-		// React to a device supporting all the requested features
-	}
-	.catch(function(error) {
-		// React to a device not supporting at least one of the requested features
-	};
+  .then(function(success) {
+    // React to a device supporting all the requested features
+  }
+  .catch(function(error) {
+    // React to a device not supporting at least one of the requested features
+  };
 ```
