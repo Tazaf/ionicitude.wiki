@@ -8,12 +8,12 @@ code|`FUNCTION`|An anonymous function that contains the code to execute only whe
 # Usage
 ```javascript
 Ionicitude.ready(function () {
-	Ionicitude.launchAR("myAR")
-		.then(function(success) {
-			// ...
-		})
-		.catch(function(error) {
-			// ...
-		});
+  Ionicitude.launchAR("myAR")
+    .then(function(success) {
+      // ...
+    })
+    .catch(function(error) {
+      // ...
+    });
 });
 ```
