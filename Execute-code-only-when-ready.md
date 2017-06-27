@@ -16,14 +16,14 @@ The syntax is exactly like the `$ionicPlatform.ready()` function, provided by Io
 ```javascript
 // This could be in a controller for example.
 Ionicitude.ready(function () {
-	Ionicitude
-		.launchAR('myAR')
-		.then(function (success) {
-			// ...
-		}
-		.catch(function (error) }
-			// ...
-		}
+  Ionicitude
+    .launchAR('myAR')
+    .then(function (success) {
+      // ...
+    }
+    .catch(function (error) }
+      // ...
+    }
 });
 ```
 This will ensure that the launch is done **only** when Ionicitude's initialization is fully completed.
