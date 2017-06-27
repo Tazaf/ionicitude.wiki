@@ -2,10 +2,10 @@ Ionicitude comes with it's own Callback Handling Mechanism (CHM) to deal with `d
 
 ```javascript
 Ionicitude.init({
-	// Using your custom CHM over Ionicitude's one.
-	customCallback: function(arViewUrl) {
-		// Do whatever handling you want to do with every document.location call's URL received from an AR View
-	}
+  // Using your custom CHM over Ionicitude's one.
+  customCallback: function(arViewUrl) {
+    // Do whatever handling you want to do with every document.location call's URL received from an AR View
+  }
 });
 ```
 
@@ -18,8 +18,8 @@ To properly function, Ionicitude's CHM needs that every URL passed as a value to
 1. The URL needs to start with `architectsdk://`, as this is a requirement from the Wikitude plugin _(you could store that somewhere in a variable to avoid rewriting it everytime)_.
 2. The following characters must be the name of the Action that the AR View want the Ionic App to execute, or, in other words, the name of the function that will be called by the Ionic App.
 3. If this function needs argument(s)...
-	1. the name of the Action in point #2 must be followed by the `?` character.
-	2. the remaining characters must form a valid JSON Object declaration. Each of this object property being one of the needed arguments.
+    1. the name of the Action in point #2 must be followed by the `?` character.
+    2. the remaining characters must form a valid JSON Object declaration. Each of this object property being one of the needed arguments.
 
 ## Valids AR View's URL
 All the following `document.location`'s URLs will be correctly interpreted and executed by the CHM:
@@ -52,14 +52,14 @@ This is **OK**:
 ```javascript
 // Give a string name and an anonymous function.
 Ionicitude.addAction('foo', function() {
-	// Some code describing what the 'foo' Action does.
+  // Some code describing what the 'foo' Action does.
 });
 ```
 
 ```javascript
 // Declare the function and then give it to the method.
 function foo() {
-	// Some code describing what the 'foo' Action does.
+  // Some code describing what the 'foo' Action does.
 }
 
 Ionicitude.addAction(foo);
@@ -68,7 +68,7 @@ Ionicitude.addAction(foo);
 ```javascript
 // Give a named function directly to the method.
 Ionicitude.addAction(function foo() {
-	// Some code describing what the 'foo' Action does.
+  // Some code describing what the 'foo' Action does.
 });
 ```
 
@@ -76,7 +76,7 @@ This is **NOT OK**:
 ```javascript
 // Don't pass only an anonymous function.
 Ionicitude.addAction(function() {
-	// Some code describing what the Action does.
+  // Some code describing what the Action does.
 });
 ```
 
@@ -89,9 +89,9 @@ To register multiple Actions one after another, you can simply chain your calls 
 function foo() { /* Some code */ }
 
 Ionicitude
-	.addAction(foo)
-	.addAction('bar', function() { ... })
-	.addAction(function baz() { ... });
+  .addAction(foo)
+  .addAction('bar', function() { ... })
+  .addAction(function baz() { ... });
 
 // Ionicitude's Action library now contains three Actions
 // — 'foo', 'bar' and 'baz' —
@@ -114,24 +114,24 @@ Let's say that your `document.location` statement looks like this:
 document.location = 'architectsdk://foo?{"bar":"Some argument value", "baz": 125.252}'
 ```
 
-Then, your `param` argument's value will translate to...
+Then, your `param` argument's value will roughly translate to...
 ```javascript
 // You don't have to write this anywhere, it's just a clearer way to look at the data
 {
-	bar: "Some argument value",
-	baz: 125.252
+  bar: "Some argument value",
+  baz: 125.252
 }
 ```
 ... and your `foo` Action should be registered like this...
 ```javascript
 // Somwhere in your Ionic App's JS, but after calling Ionicitude.init()
 Ionicitude.addAction(function foo(service, param) {
-	// You can access your param properties
-	console.log(param.bar); // Will print : "Some argument value", in the console of the Ionic WebView
-	console.log(param.baz); // Will print : 125.252, in the console of the Ionic WebView
+  // You can access your param properties
+  console.log(param.bar); // Will print : "Some argument value", in the console of the Ionic WebView
+  console.log(param.baz); // Will print : 125.252, in the console of the Ionic WebView
 	
-	// You can also access the Ionicitude service API
-	service.close(); // Or any other API's function
+  // You can also access the Ionicitude service API
+  service.close(); // Or any other API's function
 });
 ```
 
