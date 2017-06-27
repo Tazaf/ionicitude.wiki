@@ -26,15 +26,15 @@ callback|`FUNCTION`|_[Optionnal]_ If `nameOrFunction` is of type `STRING`, an an
 # Usage
 ```javascript
 Ionicitude
-	.addAction('foo', function(service) {
-		// This Action is named 'foo' and can access the Ionicitude Service API	
-	}
-	.addAction('bar', function(service, param) {
-		// This Action is named 'bar' and can access both
-		// the Ionicitude Service API (even if it doesn't need to)
-		// and as any 'param' it needs
-	}
-	.addAction('baz', function() {
-		// This Action is named 'baz' and doesn't need neither the Ionicitude Service nor any 'param'.
-	};
+  .addAction('foo', function(service) {
+    // This Action is named 'foo' and can access the Ionicitude Service API	
+  }
+  .addAction('bar', function(service, param) {
+    // This Action is named 'bar' and can access both
+    // the Ionicitude Service API (even if it doesn't need to)
+    // and as any 'param' it needs
+  }
+  .addAction('baz', function() {
+    // This Action is named 'baz' and doesn't need neither the Ionicitude Service nor any 'param'.
+  };
 ```
