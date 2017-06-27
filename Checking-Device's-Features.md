@@ -32,12 +32,12 @@ By default, `checkDevice()` checks if the device supports both of these features
 ```javascript
 // Your app only needs geolocation features ? Do...
 Ionicitude.init({
-    reqFeatures: ['geo']
+  reqFeatures: ['geo']
 });
 
 // Your app only need image tracking and/or recognition ? Do...
 Ionicitude.init({
-    reqFeatures: ['2d_tracking']
+  reqFeatures: ['2d_tracking']
 });
 ```
 
