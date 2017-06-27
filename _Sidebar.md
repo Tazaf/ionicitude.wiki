@@ -17,7 +17,7 @@
 
 1. [Ionicitude Callback Handling Mechanism (CHM)](https://github.com/Tazaf/ionicitude/wiki/Ionicitude-Callback-Handling-Mechanism-(CHM))
 
-# [API Definition](https://github.com/Tazaf/ionicitude/wiki/API-Definition)
+# [API Documentation](https://github.com/Tazaf/ionicitude/wiki/API-Documentation)
 * [`addAction()`](https://github.com/Tazaf/ionicitude/wiki/addAction())
 * [`callJavaScript()`](https://github.com/Tazaf/ionicitude/wiki/callJavaScript())
 * [`captureScreen()`](https://github.com/Tazaf/ionicitude/wiki/captureScreen())
