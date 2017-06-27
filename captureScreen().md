@@ -13,10 +13,10 @@ fileNameOrPath|`STRING`/`NULL`|If it's a file name or a file path, the screensho
 ## Usage
 ```javascript
 Ionicitude.captureScreen(true) // Screenshot will contain AR View UI and will be saved in the photo gallery.
-	.then(function(success) {
-		// React to a successfully captured screen
-	}
-	.catch(function(error) {
-		// React to a failed captured screen
-	};
+  .then(function(success) {
+    // React to a successfully captured screen
+  }
+  .catch(function(error) {
+    // React to a failed captured screen
+  };
 ```
