@@ -15,10 +15,10 @@ world_ref|`STRING`|The name of the folder that contains the files for the AR Wor
 # Usage
 ```javascript
 Ionicitude.launchAR("my_world_folder_name")
-	.then(function(success) {
-		// React to a successfull AR World launching
-	})
-	.catch(function(error) {
-		// React to a failed AR World launching
-	});
+  .then(function(success) {
+    // React to a successfull AR World launching
+  })
+  .catch(function(error) {
+    // React to a failed AR World launching
+  });
 ```
