@@ -4,11 +4,15 @@ OK :ok_hand: ! Now that you have successfully installed the cordova Wikitude plu
 
 Using any command ligne tool, go to your app's root directory and type:
 
-`ionic add ionicitude`
+```
+$> ionic add ionicitude
+```
 
 or
 
-`bower install --save ionicitude`
+```
+$> bower install --save ionicitude
+```
 
 After some download, Ionicitude will be installed on your project.
 
@@ -33,7 +37,7 @@ For those of you who prefer to use `npm install`, you can use this to install th
 This can be achieved using the following command:
 
 ```
-npm install --save ionicitude
+$> npm install --save ionicitude
 ```
 
 The plugin will then be available in your app's `node_modules` folder, and the `.js` files are located on the `dist` subfolder.
@@ -44,7 +48,7 @@ But this is not enough ! In order to use Ionicitude in your code, its file(s) mu
 You could do this by hand, but the NPM package of Ionicitude comes with a script **that copies the necesseray files from the plugin and paste them in a new `ionicitude` folder right inside the `www/lib` folder**. To execute this script, type the following command:
 
 ```
-./node_modules/.bin/install-ionicitude
+$> ./node_modules/.bin/install-ionicitude
 ```
 
 ### [Optionnal] Update your `package.json`
@@ -62,7 +66,7 @@ To spare you the trouble, you could update your poject's `package.json` by addin
   ...
 }
 ```
-This way, each time you do a `npm install` in your project folder, npm will go and fetch the latest version of your package (specifically Ionicitude) and execute the Ionicitude script that copies the latest files in the right place of your project.
+This way, each time you do a `npm install` in your project folder, npm will go and fetch the latest version of your package (specifically Ionicitude) and execute the Ionicitude script that copies the latest files at the right place of your project.
 
 ### Insert the `<script>`
 When the script is done (it should tell you so), you'll finally need to insert the `.js` file in your app's `index.html`, after the calls to `ionic.bundle.js` and `cordova.js` :
